@@ -16,7 +16,7 @@ $ yarn link
 
 ```
 $ cd ./demo
-$ yarn link react-detectable-bootstrap
+$ yarn link react-detectable-overflow
 ```
 
 - yarn start, then access `localhost:3000` with your browser.
