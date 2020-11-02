@@ -35,3 +35,9 @@ $ yarn version
 info Current version: 1.2.3
 question New version: 1.3.0
 ```
+
+# Update demo
+
+```
+$ ./bin/build-demo.sh
+```
