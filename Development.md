@@ -1,12 +1,12 @@
 # Develop with demo app
 
-- Build this project. The built product is output to `dist/` directory.
+- Build this project. The output is made in `dist/` directory.
 
 ```
 $ yarn build
 ```
 
-- yarn link at top of this repository.
+- yarn link at the top of this repository.
 
 ```
 $ yarn link
