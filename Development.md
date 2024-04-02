@@ -38,6 +38,4 @@ question New version: 1.3.0
 
 # Update demo
 
-```
-$ ./bin/build-demo.sh
-```
+Set valid token to GitHub env "NPM_TOKEN". Run GitHub Actions "Deploy to npm". 
